@@ -11,12 +11,19 @@
 
 <body>
     <model-viewer style="width: 100vw; height: 100svh; margin:0; position: fixed;"
-        alt="Neil Armstrong's"
+        alt="FAU"
         src="./model/fau.glb" 
-        ar 
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+        ar-scale="auto"
         shadow-intensity="1" 
         camera-controls
-        touch-action="pan-y">
+        touch-action="manipulation"
+        min-camera-orbit="auto auto auto"
+        max-camera-orbit="auto auto auto"
+        min-field-of-view="30deg"
+        max-field-of-view="90deg"
+        exposure="1">
     </model-viewer>
 </body>
 
